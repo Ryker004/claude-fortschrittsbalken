@@ -1,0 +1,6 @@
+{
+  "name": "zeitanzeige",
+  "version": "1.3.0",
+  "description": "Fortschrittsbalken über dem Eingabefeld: wie lange die Runde läuft und wie lange sie meist noch dauert.",
+  "types": "./types/index.d.ts"
+}

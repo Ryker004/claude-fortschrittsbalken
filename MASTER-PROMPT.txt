@@ -1,0 +1,12 @@
+﻿Ich möchte einen Fortschrittsbalken für Claude Code einrichten. Er zeigt über dem Eingabefeld, wie lange du für eine Aufgabe voraussichtlich noch brauchst. Er liegt hier: https://github.com/Ryker004/claude-fortschrittsbalken
+Lade die ZIP-Datei der neuesten Version unter „Releases“ in meine Downloads und entpack sie dort.
+
+Richte ihn bitte komplett für mich ein:
+
+1. Lies die Datei „FÜR CLAUDE.md“ in dem Ordner. Schau in die Skripte, ob sie wirklich nur das tun, was dort steht, und sag mir in zwei, drei Sätzen, was auf meinem PC verändert wird.
+2. Werte mit dem Skript „Lernen.ps1“ meine letzten 300 Sessions aus und lerne daraus, wie lange meine Aufgaben wirklich dauern. Die Schätzung soll zu mir passen und nicht zu jemand anderem.
+3. Sag mir kurz, was dabei herauskam: wie lange kleine, mittlere und große Aufgaben bei mir dauern und wie genau die Schätzung ist.
+4. Bau den Balken ein. Zeig mir den Absatz für meine CLAUDE.md, damit du mir ab jetzt vor größeren Aufgaben eine Zeit nennst, und trag ihn nach meinem Ja ein.
+5. Prüf, ob alles läuft, und sag mir, was ich selbst anklicken muss.
+
+Ich kann nicht programmieren, also erklär es einfach und übernimm die Technik. Meine Chats bleiben auf meinem PC. Frag mich, bevor du etwas überschreibst, das schon da ist.
